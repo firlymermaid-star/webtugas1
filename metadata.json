@@ -1,0 +1,6 @@
+{
+  "name": "PaPaO",
+  "description": "Sistem manajemen parkir cerdas untuk melacak kendaraan masuk/keluar, durasi parkir, dan pendapatan secara real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
